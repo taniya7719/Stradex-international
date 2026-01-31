@@ -1,4 +1,6 @@
 "use client";
+import Link from "next/link";
+import Image from "next/image";
 
 export default function Footer() {
   const scrollToSection = (id) => {
@@ -21,11 +23,18 @@ export default function Footer() {
 
         {/* BRAND */}
         <div className="md:col-span-2">
-          <h2 className="font-serif text-[26px] sm:text-[32px] mb-4">
-            Stradex International
-          </h2>
+            <Link href="/">
+  <Image
+    src="/STRADEX.png"
+    alt="Stradex Pvt Limited"
+    width={160}
+    height={40}
+    className="cursor-pointer"
+    priority
+  />
+</Link>
 
-          <ul className="space-y-3 text-[15px] sm:text-[16px] text-[#021C3C]/80">
+          <ul className="space-y-3 text-[15px] sm:text-[16px] text-[#021C3C]/80 py-4">
             <li>
               <button
                 onClick={() => scrollToSection("Complaince")}

@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
+import Image from "next/image";
 
 const navItems = [
   { name: "Home", id: "HomeSection" },
@@ -27,9 +29,17 @@ export default function Navbar() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4">
 
         {/* Logo */}
-        <div className="text-xl font-bold text-[#021C3C]">
-          Stradex <span className="font-normal">Pvt Limited</span>
-        </div>
+      <Link href="/">
+  <Image
+    src="/STRADEX.png"
+    alt="Stradex Pvt Limited"
+    width={160}
+    height={40}
+    className="cursor-pointer"
+    priority
+  />
+</Link>
+
 
         {/* Desktop Navigation */}
         <nav className="hidden lg:block">

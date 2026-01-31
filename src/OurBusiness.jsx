@@ -1,3 +1,4 @@
+import Image from "next/image";
 export default function OurBusiness() {
   const finsbeeServices = [
     "Personal Loans",
@@ -65,6 +66,15 @@ export default function OurBusiness() {
               Finsbee is a user-facing digital app enabling customers to apply for
               and compare financial products through a 100% paperless journey.
             </p>
+            <div className="mt-6">
+    <Image
+      src="/finsbee.png"
+      alt="Finsbee App Logo"
+      width={140}
+      height={40}
+      className="opacity-90 bg-[#592eff] p-3"
+    />
+  </div>
           </div>
 
           {/* SERVICES GRID */}
@@ -119,14 +129,22 @@ export default function OurBusiness() {
 
             <p className="
               font-serif text-[#021C3C]
-              text-[24px] leading-[32px]
+              text-[24px] leading-[25px]
               sm:text-[28px] sm:leading-[36px]
               lg:text-[32px] lg:leading-[40px]
             ">
               PartnerKaro is a partner-focused platform for agents, freelancers,
               and channel partners.
             </p>
-          </div>
+             <Image
+      src="/crop-partner.jpg"
+      alt="Partner karo Logo"
+      width={130}
+      height={120}
+      className="opacity-90 p-4"
+    />
+  </div>
+         
         </div>
       </div>
     </section>
